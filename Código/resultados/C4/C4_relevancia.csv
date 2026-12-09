@@ -1,0 +1,8 @@
+,mín,máx
+"Sol, pintura blanca (α_s = 0,2)",-0.007278666502368192,-0.0010763905521965489
+"Sol, pintura oscura (α_s = 0,9)",0.008009093969590708,0.014223139290976183
+"Sol, oscura + aislación no lineal",0.02582645322839605,0.041584268511048794
+"Temperatura del aire: verano − invierno (C3, Puerto Angamos)",0.035,0.035
+Oscilación diaria del BOG sin sol (C3),0.034,0.044
+"η_w: 0 → 0,97 (C2, incertidumbre del modelo; BOG ×2)",1.0,1.0
+"BOR de calibración: 0,3 → 2 %/día",5.67,5.67
